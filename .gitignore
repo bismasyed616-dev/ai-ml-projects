@@ -1,0 +1,8 @@
+data/
+__pycache__/
+.pytest_cache/
+*.pt
+*.joblib
+*.log
+train_log.txt
+.env

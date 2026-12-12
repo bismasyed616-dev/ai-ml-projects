@@ -1,0 +1,59 @@
+{
+  "selected": "lightgbm",
+  "validation": {
+    "logistic_regression": {
+      "val_auc": 0.7549737313829867
+    },
+    "lightgbm": {
+      "val_auc": 0.7882941671981855,
+      "boosting_rounds": 113
+    }
+  },
+  "test": {
+    "roc_auc": 0.7668576121769933,
+    "pr_auc": 0.5377395008330926,
+    "brier": 0.13750469175189445,
+    "threshold": 0.20999999999999996,
+    "precision": 0.43098159509202455,
+    "recall": 0.6352675207234363,
+    "f1": 0.5135546756015839,
+    "cost_ratio_vs_approve_all": 0.5324792765636774,
+    "default_rate": 0.22116666666666668,
+    "logistic_baseline_test_auc": 0.7392903580687916
+  },
+  "fairness_by_sex": {
+    "male": {
+      "n": 2380,
+      "auc": 0.7528762028900303,
+      "flag_rate": 0.3487394957983193,
+      "actual_default_rate": 0.24033613445378152,
+      "recall": 0.6346153846153846
+    },
+    "female": {
+      "n": 3620,
+      "auc": 0.7758861805531477,
+      "flag_rate": 0.3110497237569061,
+      "actual_default_rate": 0.2085635359116022,
+      "recall": 0.6357615894039735
+    }
+  },
+  "top_features_permutation_auc_drop": {
+    "max_delay": 0.02799422336345884,
+    "pay_0": 0.026561702002766974,
+    "utilisation": 0.009634975420643769,
+    "bill_amt1": 0.00873273880162532,
+    "n_late_months": 0.006025545157172611,
+    "limit_bal": 0.003892607153398749,
+    "repay_ratio": 0.0033864042732833686,
+    "pay_amt2": 0.0023584098080261886,
+    "pay_amt3": 0.001351110692545417,
+    "bill_amt2": 0.0009268022679738142
+  },
+  "assumptions": {
+    "cost_false_negative": 5.0,
+    "cost_false_positive": 1.0
+  },
+  "n_train": 19200,
+  "n_val": 4800,
+  "n_test": 6000
+}
